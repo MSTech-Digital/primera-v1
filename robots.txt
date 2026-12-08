@@ -1,7 +1,0 @@
-# VERSIÓN PRIVADA DE REVISIÓN: no indexar.
-# Al publicar la versión definitiva, sustituir por:
-#   User-agent: *
-#   Allow: /
-#   Sitemap: https://DOMINIO-DEFINITIVO/sitemap.xml
-User-agent: *
-Disallow: /
