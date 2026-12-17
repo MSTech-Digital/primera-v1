@@ -1,0 +1,27 @@
+FOTOGRAFÍAS PENDIENTES — Nutrióloga Spa Wellness
+
+Coloca aquí cada fotografía real con el nombre exacto y, después, cambia su valor
+a true en js/config.js (sección "fotos"). Mientras sea false, la página muestra un
+espacio provisional y nunca una imagen rota.
+
+Archivo                          Proporción   Tamaño sugerido   Dónde aparece
+consulta-nutricional.webp        16:9         1280 x 720 px     Servicios (destacado)
+constelaciones-familiares.webp   16:9         1280 x 720 px     Servicios (destacado)
+terapia-quirofisica.webp         16:9         1280 x 720 px     Tarjeta de servicio
+tratamientos-faciales.webp       16:9         1280 x 720 px     Tarjeta de servicio
+tratamientos-corporales.webp     16:9         1280 x 720 px     Tarjeta de servicio
+masajes.webp                     16:9         1280 x 720 px     Tarjeta de servicio
+encuentros-emocionales.webp      16:9         1280 x 720 px     Tarjeta de servicio
+especialista.webp                1:1          1000 x 1000 px    Conoce a tu especialista
+especialista-portada.webp        4:5          960 x 1200 px     Portada (se carga directamente en index.html)
+
+Formato WebP, calidad 75–82, idealmente menos de 200 KB por archivo (squoosh.app).
+Solo fotografías reales del negocio y de la especialista, con autorización de las
+personas que aparezcan. No usar imágenes de bancos como si fueran del consultorio.
+
+ESTADO ACTUAL (1 de diciembre de 2026)
+- Siete imágenes de servicios son ILUSTRATIVAS, generadas con IA y aprobadas solo para revisión.
+  En js/config.js tienen el valor "ilustrativa" y la página muestra la leyenda «Imagen ilustrativa».
+  No representan a la especialista, a sus pacientes ni a sus instalaciones. No usarlas en la galería de resultados.
+- encuentros-emocionales.webp: también ilustrativa (generada con IA), con leyenda «Imagen ilustrativa».
+- especialista.webp y especialista-portada.webp: fotografía real enviada por la clienta (dos encuadres).
