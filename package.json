@@ -1,0 +1,10 @@
+{
+  "name": "nutriologa-spa-wellness",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sitio de revisión de Nutrióloga Spa Wellness (HTML, CSS y JavaScript). Desarrollado por MSTech Digital.",
+  "type": "module",
+  "dependencies": {
+    "@vercel/functions": "^4.0.1"
+  }
+}
